@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "name": "Column Cycle",
+    "user_id": "test-user-id",
+    "start_date": "2024-04-01",
+    "end_date": "2024-06-30",
+    "total_application_count": 2,
+    "total_oa_count": 0,
+    "total_interview_count": 1,
+    "total_offer_count": 0,
+    "total_rejection_count": 0,
+    "total_other_count": 0
+  }
+]

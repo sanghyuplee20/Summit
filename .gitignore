@@ -1,0 +1,62 @@
+__MACOSX
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.secrets
+
+# -------------------------------
+#  PYTHON / DJANGO
+# -------------------------------
+# Byte-compiled / compiled or caches
+*.py[cod]
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# Pytest & other testing caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django-specific
+*.log
+local_settings.py
+*.dump
+
+# Redis
+dump.rdb
+
+frontend/.pnpm-store

@@ -1,0 +1,156 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: 
+      - master
+      - dev
+  pull_request:
+    branches: 
+      - master
+      - dev
+
+jobs:
+  lint:
+    name: Lint and Formatting Checks (Frontend)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Setup Node.js
+        uses: actions/setup-node@v2
+        with:
+          node-version: '18.12'
+      - name: Install PNPM
+        run: npm install -g pnpm
+      - name: Install Frontend Dependencies
+        run: |
+          cd frontend
+          pnpm install --frozen-lockfile
+      - name: Run ESLint
+        run: |
+          cd frontend
+          pnpm lint
+      - name: Run Prettier Check
+        run: |
+          cd frontend
+          pnpm prettier:check
+  react-tests:
+    name: React Unit Tests (Jest)
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v2
+      - name: Setup Node.js
+        uses: actions/setup-node@v2
+        with:
+          node-version: '18.12'
+      - name: Install PNPM
+        run: npm install -g pnpm
+      - name: Install Frontend Dependencies
+        run: |
+          cd frontend
+          pnpm install --frozen-lockfile
+      - name: Run React Tests
+        run: |
+          cd frontend
+          pnpm test
+  django-tests:
+    name: Django Unit Tests
+    runs-on: ubuntu-latest
+    environment: drf-env 
+    needs: lint
+    env:
+      DJANGO_SECRET_KEY: ${{ secrets.DJANGO_SECRET_KEY }}
+      DJANGO_DEBUG: ${{ secrets.DJANGO_DEBUG }}
+      DJANGO_ALLOWED_HOSTS: ${{ secrets.DJANGO_ALLOWED_HOSTS }}
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+      SUPABASE_JWT_SECRET: ${{ secrets.SUPABASE_JWT_SECRET }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      CELERY_BROKER_URL: ${{ secrets.CELERY_BROKER_URL }}
+      CELERY_RESULT_BACKEND: ${{ secrets.CELERY_RESULT_BACKEND }}
+    services:
+      redis:
+        image: redis:latest
+        ports:
+          - 6379:6379
+    steps:
+      - name: Checkout repository (with LFS)
+        uses: actions/checkout@v3
+        with:
+          lfs: true
+          fetch-depth: 0
+      - name: Pull LFS files
+        run: |
+          git lfs install --skip-smudge
+          git lfs pull
+      - name: Setup Python
+        uses: actions/setup-python@v2
+        with:
+          python-version: '3.10'
+      - name: Install Backend Dependencies
+        run: |
+          cd backend
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run Django Tests
+        run: |
+          cd backend
+          python manage.py test --keepdb
+  e2e-tests:
+    name: End-to-End Tests (Cypress)
+    runs-on: ubuntu-latest
+    environment: drf-env
+    needs: [react-tests, django-tests]
+    steps:
+      - uses: actions/checkout@v2
+      - name: Install PNPM
+        run: |
+          cd frontend
+          npm install -g pnpm
+      - name: Install Frontend Dependencies
+        run: |
+          cd frontend
+          pnpm install --frozen-lockfile
+      - name: Create .env file for Frontend
+        run: |
+          touch frontend/.env
+          echo "VITE_SUPABASE_URL=${{ secrets.VITE_SUPABASE_URL }}" >> frontend/.env
+          echo "VITE_SUPABASE_KEY=${{ secrets.VITE_SUPABASE_KEY }}" >> frontend/.env
+          echo "VITE_API_URL=${{ secrets.VITE_API_URL }}" >> frontend/.env
+          echo "VITE_SUPABASE_SERVICE_ROLE_KEY=${{ secrets.VITE_SUPABASE_SERVICE_ROLE_KEY }}" >> frontend/.env
+          echo "VITE_TEST_PASS=${{ secrets.VITE_TEST_PASS }}" >> frontend/.env
+          echo "VITE_CALLBACK_URL=${{ secrets.VITE_CALLBACK_URL }}" >> frontend/.env
+      - name: Create .env file for Backend
+        run: |
+          touch backend/.env
+          echo "DJANGO_SECRET_KEY=${{ secrets.DJANGO_SECRET_KEY }}" >> backend/.env
+          echo "DJANGO_ALLOWED_HOSTS=${{ secrets.DJANGO_ALLOWED_HOSTS }}" >> backend/.env
+          echo "DJANGO_DEBUG=${{ secrets.DJANGO_DEBUG }}" >> backend/.env
+          echo "DATABASE_URL=${{ secrets.DATABASE_URL }}" >> backend/.env
+          echo "SUPABASE_JWT_SECRET=${{ secrets.SUPABASE_JWT_SECRET }}" >> backend/.env
+          echo "SUPABASE_KEY=${{ secrets.SUPABASE_KEY }}" >> backend/.env
+          echo "SUPABASE_URL=${{ secrets.SUPABASE_URL }}" >> backend/.env
+          echo "GOOGLE_CLIENT_ID=${{ secrets.GOOGLE_CLIENT_ID }}" >> backend/.env
+          echo "GOOGLE_CLIENT_SECRET=${{ secrets.GOOGLE_CLIENT_SECRET }}" >> backend/.env
+          echo "OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }}" >> backend/.env
+          echo "CELERY_BROKER_URL=redis://redis:6379/0" >> backend/.env
+          echo "CELERY_RESULT_BACKEND=redis://redis:6379/0" >> backend/.env
+        shell: bash
+      - name: Start Docker Compose Environment
+        run: docker compose -f docker-compose.yaml up -d
+      - name: Wait for Services to be Ready
+        run: sleep 20
+      - name: Install Xvfb and Cypress Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb libnss3 libatk-bridge2.0-0 libgtk-3-0 libxss1 libasound2t64 libgbm1
+      - name: Run Cypress Tests
+        run: |
+          cd frontend
+          xvfb-run pnpm cypress:run
+      - name: Tear Down Docker Compose Environment
+        run: docker compose -f docker-compose.yaml down

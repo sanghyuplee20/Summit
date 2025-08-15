@@ -1,0 +1,680 @@
+[
+    {
+        "Job_related": "No",
+        "Company": "Supabase",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Render",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Not mentioned",
+        "Status": "Not mentioned",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Dropbox",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Walmart Inc.",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Adobe Systems Incorporated",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "CVS Health",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Uber",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Palantir Technologies",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Roblox",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Mastercard",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Wonsulting",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Palantir Technologies",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Google LLC",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "MicroStrategy",
+        "Status": "OA (Online Assessment)",
+        "Deadline": "10/18/2024"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "IBM",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "CACI",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Supabase",
+        "Status": "Null",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Epic Games",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "MongoDB",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Render",
+        "Status": "Null",
+        "Deadline": "2025-03-14"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Google",
+        "Status": "Applied",
+        "Deadline": "Sep 12, 2024"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "EchoStar",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Render, Inc.",
+        "Status": "Null",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Amazon Robotics",
+        "Status": "OA (Online Assessment)",
+        "Deadline": "Friday, 12/6/2024"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Amazon Robotics",
+        "Status": "Interview",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Bloomberg",
+        "Status": "Interview",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Optiver",
+        "Status": "OA (Online Assessment)",
+        "Deadline": "15 days from Jul 18, 2024"
+    },
+    {
+        "Job_related": "No",
+        "Company": "WonsultingAI",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Google",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "ASML",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Amazon",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Mastercard",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Adobe",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "MicroStrategy Incorporated",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Bloomberg",
+        "Status": "Offer",
+        "Deadline": "Monday, December 9th, 2024"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Electronic Arts",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Stripe",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Wonsulting",
+        "Status": "Other (This email is not about a specific job application status, but about job search advice and services)",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Google",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Akuna Capital",
+        "Status": "OA (Online Assessment)",
+        "Deadline": "30 days from the date the assessment link is received"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel Inc.",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "MongoDB",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Duke Energy",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Netflix",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Bose",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Google",
+        "Status": "Interview",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Supabase",
+        "Status": "Null",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Tesla, Inc.",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Render, Inc.",
+        "Status": "Null",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Walmart Inc.",
+        "Status": "OA",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Akuna Capital",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "WonsultingAI",
+        "Status": "Other (The email is a promotional one, not directly related to a specific job application status)",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Google LLC",
+        "Status": "Null",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Not mentioned",
+        "Status": "Not mentioned",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Google LLC",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Mastercard",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Bloomberg",
+        "Status": "Interview",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Tesla",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "ByteDance",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Roblox",
+        "Status": "OA (Online Assessment)",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Uber",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Stripe",
+        "Status": "OA (Online Assessment)",
+        "Deadline": "14 days from December 4, 2024"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Render, Inc.",
+        "Status": "Null",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Supabase",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Adobe",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Palantir Technologies",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Akuna Capital",
+        "Status": "Interview",
+        "Deadline": "30 days from the date of the email (October 23, 2024)"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Powin",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "OpenAI",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel",
+        "Status": "Null",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Micron",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "IBM",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Bloomberg",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Wonsulting",
+        "Status": "Other (This email is about a service to help with job applications, not a specific application status)",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Stripe",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Optiver",
+        "Status": "Interview",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Lyft",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Render, Inc.",
+        "Status": "Null",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Otis Elevator Company",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Bloomberg",
+        "Status": "Invitation to Apply",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Ramp",
+        "Status": "Applied",
+        "Deadline": "7 days from the day of receiving the email"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Akuna Capital",
+        "Status": "Applied",
+        "Deadline": "30 days from the date the HackerRank test is received."
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Optiver",
+        "Status": "OA (Online Assessment)",
+        "Deadline": "Not specified in the email, but the applicant is advised to complete the assessment within 15 days."
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Google",
+        "Status": "Interview",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "IBM",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Dow Jones",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Waymo",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Optiver",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Bloomberg",
+        "Status": "Interview",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Optiver",
+        "Status": "OA",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel Inc.",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Roblox",
+        "Status": "OA (Online Assessment)",
+        "Deadline": "Saturday, August 31, 2024"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "IBM",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Wonsulting",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Walmart Inc.",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Tradeweb",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Google",
+        "Status": "Offer",
+        "Deadline": "12/19/2024"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Vercel",
+        "Status": "Other (Sign-up process)",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Roblox",
+        "Status": "Applied",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Tesla",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Epic Games",
+        "Status": "OA",
+        "Deadline": "9/6/2024"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Akuna Capital",
+        "Status": "Rejection",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Wonsulting",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "No",
+        "Company": "Not mentioned",
+        "Status": "Not applicable",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Wonsulting",
+        "Status": "Other",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Wonsulting",
+        "Status": "Other (This email is about a service that helps with job applications, not a specific application)",
+        "Deadline": "Null"
+    },
+    {
+        "Job_related": "Yes",
+        "Company": "Mastercard",
+        "Status": "Applied",
+        "Deadline": "Null"
+    }
+]
